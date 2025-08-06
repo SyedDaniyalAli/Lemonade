@@ -1,4 +1,4 @@
-package com.example.lemonade
+package com.sda.lemonade
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
