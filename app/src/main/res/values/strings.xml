@@ -4,4 +4,8 @@
     <string name="lemon_content_description">Lemon Content Description\n</string>
     <string name="lemon_select">Select Lemon</string>
     <string name="lemon_tree_content_description">Lemon Tree Content Description</string>
+    <string name="lemon_drink">Lemonade Drink</string>
+    <string name="lemonade_content_description">Lemonade Drink Content Description</string>
+    <string name="lemon_empty_glass">Lemonade Empty Glass</string>
+    <string name="empty_glass_content_description">Lemonade Empty Glass Content Description</string>
 </resources>
